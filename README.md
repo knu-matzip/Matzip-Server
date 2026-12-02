@@ -69,6 +69,7 @@ controller → service → repository → DB
 ```
 
 ## ERD
+https://dbdiagram.io/d/knu-matzip-erd-6b0ffd7a1307422b2640b85e
 <img width="1000" alt="knu-matzip-erd" src="https://github.com/user-attachments/assets/912e44c8-7cd8-4363-aae3-a79cf1c747dc" />
 
 
