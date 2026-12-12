@@ -69,6 +69,7 @@ controller → service → repository → DB
 ```
 
 ## ERD
+https://dbdiagram.io/d/knu-matzip-erd-6b0ffd7a1307422b2640b85e
 <img width="1000" alt="knu-matzip-erd" src="docs/erd/erd.png" />
 
 - `place_category`, `place_tag`, `refresh_token`을 제외한 모든 테이블은 `created_at`, `updated_at` 컬럼을 가진다(`BaseEntity`).
