@@ -1,5 +1,5 @@
-# 1. 베이스 이미지 설정 (JDK 환경)
-FROM openjdk:17-jdk-slim
+# 1. 베이스 이미지 설정 (JRE 환경)
+FROM eclipse-temurin:17-jre
 
 # 2. 작업 디렉토리 설정
 WORKDIR /app

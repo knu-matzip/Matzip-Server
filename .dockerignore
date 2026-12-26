@@ -1,5 +1,8 @@
 .git
 build/
+# Dockerfile이 복사하는 실행 jar만 허용한다 (plain jar 제외)
+!build/libs/*.jar
+build/libs/*-plain.jar
 out/
 .gradle/
 Dockerfile
